@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Testi in Auto</string>
+
+    <!-- Telefono -->
+    <string name="subtitle">Il testo delle canzoni di Spotify, sincronizzato, sullo schermo di Android Auto.</string>
+    <string name="grant_access">Consenti accesso alle notifiche</string>
+    <string name="later">Ritarda testo</string>
+    <string name="earlier">Anticipa testo</string>
+    <string name="credit">Testi forniti da LRCLIB.net · i testi già visti restano salvati sul telefono</string>
+    <string name="status_no_permission">Per sapere quale canzone sta suonando l\'app ha bisogno dell\'accesso alle notifiche. Tocca il pulsante qui sotto e attiva «Testi in Auto».</string>
+    <string name="status_no_player">Nessun brano in riproduzione: fai partire una canzone su Spotify.</string>
+    <string name="status_loading">Cerco il testo di «%1$s»…</string>
+    <string name="status_synced">Testo sincronizzato trovato ✔</string>
+    <string name="status_plain">Trovato solo il testo non sincronizzato: scorrerà in base alla durata del brano.</string>
+    <string name="status_instrumental">Brano strumentale ♪</string>
+    <string name="status_not_found">Nessun testo trovato su LRCLIB per questo brano.</string>
+    <string name="status_network">Errore di rete: riprovo tra poco…</string>
+
+    <string name="cast_start">Trasmetti lo schermo all\'auto</string>
+    <string name="cast_stop">Interrompi trasmissione</string>
+    <string name="cast_channel">Trasmissione all\'auto</string>
+    <string name="cast_active">Trasmissione all\'auto attiva</string>
+    <string name="cast_hint">Sul monitor apri «Testi e video». Funziona solo ad auto ferma.</string>
+
+    <!-- Auto -->
+    <string name="car_display_name">Testi e video</string>
+    <string name="car_row_track">In riproduzione</string>
+    <string name="car_row_sync">Sincronia</string>
+    <string name="car_row_now">Ora</string>
+    <string name="car_row_next">Dopo</string>
+    <string name="car_need_permission">Apri l\'app sul telefono e consenti l\'accesso alle notifiche</string>
+    <string name="car_no_player">Nessuna musica in riproduzione</string>
+    <string name="action_later">Ritarda</string>
+    <string name="action_earlier">Anticipa</string>
+    <string name="offset_zero">Nessuna correzione</string>
+    <string name="offset_earlier">Testo anticipato di %1$s s</string>
+    <string name="offset_later">Testo ritardato di %1$s s</string>
+</resources>
